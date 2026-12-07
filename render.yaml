@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: threads-aman-api
+    env: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    envVars:
+      - key: THREADS_ACCESS_TOKEN
+        sync: false
+      - key: DAILY_BUDGET
+        value: 900
+      - key: ALLOWED_ORIGINS
+        value: "*"

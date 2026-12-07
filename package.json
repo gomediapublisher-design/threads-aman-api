@@ -1,0 +1,1 @@
+{"description":"Backend publik Threads Aman — cek risiko username Threads lewat API resmi Meta.","engines":{"node":">=18"},"main":"server.js","name":"threads-aman-api","private":true,"scripts":{"start":"node server.js"},"type":"module","version":"1.0.0"}
